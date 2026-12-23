@@ -1,6 +1,6 @@
 # CAR_BOARD 회로도 — 설명 및 검토 사항
 
-작성: 2026-11-10 새벽 (Claude, Capture 자동 작성)
+작성: 2026-11-10
 프로젝트: `hardware/car_board/schematic/CAR_BOARD.opj` (SCHEMATIC1 / PAGE1, 22×17in 한 장)
 넷리스트: `hardware/car_board/netlist/` (pstchip / pstxprt / pstxnet.dat) — 오류 0, 경고 7(부품 이름 31자 잘림, 무해)
 BOM: `hardware/car_board/schematic/CAR_BOARD_BOM.csv`
