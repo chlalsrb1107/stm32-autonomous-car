@@ -1,0 +1,22 @@
+M48
+METRIC,LZ
+;FILE_FORMAT=2:5
+;Excellon METRIC, 2 integer + 5 decimal digits, leading and trailing zeros kept, absolute
+T01C.3
+T02C.8
+T03C.9
+T04C.9398
+T05C1.143
+T06C1.
+;LEADER: 12 
+;HEADER: none
+;CODE  : ASCII 
+;FILE  : MANGO-1-2-np.drl for  ... layers TOP and BOTTOM
+;DESIGN: MANGO.drl
+;T06 Holesize 1. = 1.000000 Tolerance = +0.000000/-0.000000 NON_PLATED MM Quantity = 2
+%
+G90
+T06
+X5460000Y1620000
+X5460000Y1180000
+M30

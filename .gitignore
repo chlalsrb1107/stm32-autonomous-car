@@ -1,0 +1,8 @@
+build/
+*.exe
+*.o
+*.bak*
+__pycache__/
+*.lck
+*.jrl*
+.DS_Store

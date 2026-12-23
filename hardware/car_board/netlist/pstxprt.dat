@@ -1,0 +1,549 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 22.1.0 d001Nov-15-2026 at 15:41:26 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='CAR_BOARD';
+ POST_TIME='Oct  6 2022 20:42:06';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ BT1 'HEADER 4_BH_18650X2_18650X2':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20863@CONNECTOR.HEADER 4.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20863@connector.\header 4.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20863@connector.\header 4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,150)',
+ SECTION='';
+
+PART_NAME
+ C1 'CAPACITOR POL_CAPPOL_D6R3_220UF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20947@DISCRETE.CAPACITOR POL.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20947@discrete.\capacitor pol.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20947@discrete.\capacitor pol.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,360)',
+ SECTION='';
+
+PART_NAME
+ C10 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21367@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21367@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21367@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1830,860)',
+ SECTION='';
+
+PART_NAME
+ C11 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21027@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21027@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21027@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(660,540)',
+ SECTION='';
+
+PART_NAME
+ C12 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21177@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21177@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21177@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1630,460)',
+ SECTION='';
+
+PART_NAME
+ C13 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21459@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21459@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21459@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(960,1300)',
+ SECTION='';
+
+PART_NAME
+ C14 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21469@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21469@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21469@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,1300)',
+ SECTION='';
+
+PART_NAME
+ C2 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20957@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20957@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20957@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,360)',
+ SECTION='';
+
+PART_NAME
+ C3 'CAP NP_SMC0805_10UF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20967@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20967@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20967@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,360)',
+ SECTION='';
+
+PART_NAME
+ C4 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20977@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20977@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20977@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,360)',
+ SECTION='';
+
+PART_NAME
+ C5 'CAP NP_SMC0805_10UF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20987@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20987@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20987@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,540)',
+ SECTION='';
+
+PART_NAME
+ C6 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20997@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20997@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20997@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,540)',
+ SECTION='';
+
+PART_NAME
+ C7 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21255@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21255@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21255@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(360,860)',
+ SECTION='';
+
+PART_NAME
+ C8 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21283@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21283@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21283@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(800,860)',
+ SECTION='';
+
+PART_NAME
+ C9 'CAP NP_SMC0805_100NF':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21321@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21321@discrete.\cap np.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21321@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1300,860)',
+ SECTION='';
+
+PART_NAME
+ D1 'LED_LED0805_LED_5V':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21429@DISCRETE.LED.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21429@discrete.\led.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21429@discrete.\led.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(590,1300)',
+ SECTION='';
+
+PART_NAME
+ D2 'LED_LED0805_LED_3V3':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21449@DISCRETE.LED.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21449@discrete.\led.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21449@discrete.\led.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(850,1300)',
+ SECTION='';
+
+PART_NAME
+ F1 'FUSE_PPTC_2920_FSMD300-15':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20887@DISCRETE.FUSE.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20887@discrete.\fuse.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20887@discrete.\fuse.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(360,180)',
+ SECTION='';
+
+PART_NAME
+ J1 'HEADER 20_SKT1X20_P254_D1143_MA':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21037@CONNECTOR.HEADER 20.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21037@connector.\header 20.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21037@connector.\header 20.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1050,150)',
+ SECTION='';
+
+PART_NAME
+ J10 'HEADER 4_HDR1X4_P254_TEST':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21479@CONNECTOR.HEADER 4.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21479@connector.\header 4.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21479@connector.\header 4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1300)',
+ SECTION='';
+
+PART_NAME
+ J11 'HEADER 6_HDR1X6_P254_EXPANSION':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21493@CONNECTOR.HEADER 6.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21493@connector.\header 6.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21493@connector.\header 6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1400,1300)',
+ SECTION='';
+
+PART_NAME
+ J12 'HEADER 6_HDR1X6_P254_BT_HC05':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21511@CONNECTOR.HEADER 6.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21511@connector.\header 6.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21511@connector.\header 6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1650,1300)',
+ SECTION='';
+
+PART_NAME
+ J2 'HEADER 20_SKT1X20_P254_D1143__1':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21083@CONNECTOR.HEADER 20.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21083@connector.\header 20.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21083@connector.\header 20.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1300,150)',
+ SECTION='';
+
+PART_NAME
+ J3 'HEADER 6_MOLEX_5267_06_LIDAR_F':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21227@CONNECTOR.HEADER 6.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21227@connector.\header 6.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21227@connector.\header 6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,850)',
+ SECTION='';
+
+PART_NAME
+ J4 'HEADER 6_MOLEX_5267_06_TOF_L':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21265@CONNECTOR.HEADER 6.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21265@connector.\header 6.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21265@connector.\header 6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(550,850)',
+ SECTION='';
+
+PART_NAME
+ J5 'HEADER 6_MOLEX_5267_06_TOF_R':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21303@CONNECTOR.HEADER 6.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21303@connector.\header 6.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21303@connector.\header 6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1050,850)',
+ SECTION='';
+
+PART_NAME
+ J6 'HEADER 2_MOLEX_5267_02_MOTOR_FL':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21187@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21187@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21187@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,150)',
+ SECTION='';
+
+PART_NAME
+ J7 'HEADER 2_MOLEX_5267_02_MOTOR_RL':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21197@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21197@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21197@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,250)',
+ SECTION='';
+
+PART_NAME
+ J8 'HEADER 2_MOLEX_5267_02_MOTOR_FR':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21207@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21207@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21207@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,350)',
+ SECTION='';
+
+PART_NAME
+ J9 'HEADER 2_MOLEX_5267_02_MOTOR_RR':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21217@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21217@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21217@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,450)',
+ SECTION='';
+
+PART_NAME
+ JP1 'HEADER 2_JMP_2P_P254_JMP_3V3':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20937@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20937@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20937@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,530)',
+ SECTION='';
+
+PART_NAME
+ JP2 'HEADER 2_JMP_2P_P254_JMP_LUNA':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21245@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21245@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21245@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,1030)',
+ SECTION='';
+
+PART_NAME
+ Q1 'MOSFET P_SOT23_AO3401_AO3401A':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21397@DISCRETE.MOSFET P.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21397@discrete.\mosfet p.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21397@discrete.\mosfet p.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,1300)',
+ SECTION='';
+
+PART_NAME
+ R1 'R_SMR0805_4.7K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21377@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21377@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21377@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,860)',
+ SECTION='';
+
+PART_NAME
+ R10 'R_SMR0805_470':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21439@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21439@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21439@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,1300)',
+ SECTION='';
+
+PART_NAME
+ R2 'R_SMR0805_4.7K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21387@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21387@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21387@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1990,860)',
+ SECTION='';
+
+PART_NAME
+ R3 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21293@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21293@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21293@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(880,860)',
+ SECTION='';
+
+PART_NAME
+ R4 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21331@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21331@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21331@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1380,860)',
+ SECTION='';
+
+PART_NAME
+ R5 'R_SMR0805_10K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21167@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21167@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21167@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1550,460)',
+ SECTION='';
+
+PART_NAME
+ R6 'R_SMR0805_100K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21007@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21007@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21007@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,540)',
+ SECTION='';
+
+PART_NAME
+ R7 'R_SMR0805_33K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21017@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21017@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21017@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,540)',
+ SECTION='';
+
+PART_NAME
+ R8 'R_SMR0805_10K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21409@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21409@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21409@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(260,1300)',
+ SECTION='';
+
+PART_NAME
+ R9 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21419@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21419@discrete.\r.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21419@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,1300)',
+ SECTION='';
+
+PART_NAME
+ SW1 'SW SLIDE-SPDT_SW_SLIDE_SPDT_3P_':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20897@DISCRETE.SW SLIDE-SPDT.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20897@discrete.\sw slide-spdt.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20897@discrete.\sw slide-spdt.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,120)',
+ SECTION='';
+
+PART_NAME
+ U1 'HEADER 4_MOD_LM2596S_VC021_LM25':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20909@CONNECTOR.HEADER 4.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20909@connector.\header 4.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20909@connector.\header 4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,150)',
+ SECTION='';
+
+PART_NAME
+ U2 'HEADER 4_MOD_AMS1117_33_AMS1117':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20923@CONNECTOR.HEADER 4.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20923@connector.\header 4.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20923@connector.\header 4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,350)',
+ SECTION='';
+
+PART_NAME
+ U3 'HEADER 16_MOD_TB6612FNG_TB6612F':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21129@CONNECTOR.HEADER 16.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21129@connector.\header 16.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21129@connector.\header 16.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1650,150)',
+ SECTION='';
+
+PART_NAME
+ U4 'HEADER 10_MOD_GY6500_GY-6500':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS21341@CONNECTOR.HEADER 10.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins21341@connector.\header 10.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins21341@connector.\header 10.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1550,850)',
+ SECTION='';
+
+PART_NAME
+ U5 'HEADER 2_CHG_2P_P254_SZH-MIN008':;
+
+SECTION_NUMBER 1
+ '@CAR_BOARD.SCHEMATIC1(SCH_1):INS20877@CONNECTOR.HEADER 2.NORMAL(CHIPS)':
+ C_PATH='@car_board.schematic1(sch_1):ins20877@connector.\header 2.normal\(chips)',
+ P_PATH='@car_board.schematic1(sch_1):page_ins20877@connector.\header 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,350)',
+ SECTION='';
+
+END.
